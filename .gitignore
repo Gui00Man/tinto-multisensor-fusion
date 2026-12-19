@@ -1,0 +1,18 @@
+# whitelist: only code, paper and repo files are tracked
+/*
+!/src/
+!/docs/
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/.gitignore
+/docs/*
+!/docs/paper2/
+/docs/paper2/figures/f1_dataset.png
+/docs/paper2/figures/f2_pipeline.png
+/docs/paper2/figures/f5_maps.png
+/docs/paper2/figures/f_rizaldy2024_fig6.png
+__pycache__/
+*.npy
+*.npz
+.kaggle/
